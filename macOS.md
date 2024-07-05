@@ -1,5 +1,6 @@
 # Prerequisites 
 * A Shimmer3 device paired to the macOS machine
+* Last tested [using](https://github.com/ShimmerEngineering/Shimmer-Java-Android-API/commit/b85a9adae8a80e5cc9ec3ff3287fe2d8af88f476)
 
 # Notes
 * pairing key is 1234
