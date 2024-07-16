@@ -9,5 +9,12 @@
 
 # Demo
 
-https://github.com/ShimmerEngineering/Shimmer-Java-Android-API/assets/2862032/2d70cb68-51c9-4b80-a1c7-95b97dfe1b53
+## Start Example and Set Address
+https://github.com/user-attachments/assets/645c313a-f8c4-4f37-a24b-79518c7831fa
+
+## Connect and Start Streaming
+https://github.com/user-attachments/assets/abad50a1-3f86-4f32-baf0-a6cebdd62fbe
+
+## Plot Data
+https://github.com/user-attachments/assets/2fe882b2-f859-48a3-a7df-8bd7d1e2f894
 
