@@ -1,0 +1,3 @@
+SensorMapsExample within the ShimmerPCBasicExamples supports BLE comms to a Shimmer3 device granted it has the [prerequisite](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support) hardware and firmware.
+
+This example has to be used with the following [app](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerAPI/ShimmerBLEGrpc) that acts as the bridge between BLE comms and Java using GRPC.
